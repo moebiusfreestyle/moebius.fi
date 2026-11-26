@@ -117,7 +117,13 @@ main > *:not(.band):not(.gallery):not(.columns):not(.wide):not(.lightbox) { max-
 .band-logo img { width:min(100%,640px); height:auto; vertical-align:top; filter:drop-shadow(0 1px 3px rgb(0 0 0 / 60%)) drop-shadow(0 0 16px rgb(0 0 0 / 55%)); }
 /* Blue tint over a page hero photo, so the white heading stays readable. An
    inset shadow is painted above the background image but below the text. */
-.band-tint { box-shadow:inset 0 0 0 100vmax rgb(0 96 160 / 50%); }
+.band-tint { box-shadow:inset 0 0 0 100vmax rgb(0 96 160 / 50%); transition:box-shadow .6s ease; }
+/* The tint fades out under the pointer, so the photo can be seen as it is;
+   the shadow keeps the white heading readable over snow and sky. It stays
+   on while the pointer or focus is on the hero's button. */
+.band-tint h1 { text-shadow:0 1px 3px rgb(0 0 0 / 60%), 0 0 16px rgb(0 0 0 / 55%); }
+.band-tint:hover, .band-tint:active { box-shadow:inset 0 0 0 100vmax transparent; }
+.band-tint:has(a:hover, a:focus-visible) { box-shadow:inset 0 0 0 100vmax rgb(0 96 160 / 50%); }
 /* Heading moved up or down into empty space in the photo (hero headingAt) */
 .band-placed { position:relative; }
 .band-placed > h1, .band-placed > h2 { position:absolute; left:0; right:0; top:var(--heading-at); transform:translateY(-50%); margin:0; padding:0 20px; }

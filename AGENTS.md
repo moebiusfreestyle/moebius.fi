@@ -95,7 +95,8 @@ at render time as an inline `text-align` style.
   original pixel size, and a 12-megapixel image is slow to decode.
 - Page hero and footer photos are stored without the blue tint; the
   stylesheet adds it (`.band-tint`, `.site-footer`), so do not bake it into
-  new images. `tint: false` under `hero` leaves a photo as it is. Mid-page
+  new images. The tint fades out while the pointer is on the photo.
+  `tint: false` under `hero` leaves a photo as it is. Mid-page
   `<Band>`s are not tinted.
 - Images go in `src/assets/` and are referred to by file name in components
   (`<Gallery images={["a.jpg"]} />`) or by relative path in Markdown
