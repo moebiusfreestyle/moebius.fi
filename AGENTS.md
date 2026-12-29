@@ -80,6 +80,8 @@ at render time as an inline `text-align` style.
 - `class="wide-only"` on an element (usually a `Columns` `<div>`) hides it
   at phone width, where the columns stack; the front page uses it for the
   decorative club logo.
+- `<span class="copyable">…</span>` marks text meant to be copied, such as an
+  account number, so that one click or tap selects all of it.
 - `Gallery` is for photos and crops them to 3:2, up to four per row; a
   gallery with fewer photos gets that many columns so the row stays full
   width. Images that must stay whole go in `<Wide>` as plain Markdown images.

@@ -236,3 +236,14 @@ tr.podium td { background:#faf7e3; }
   .footer-inner { grid-template-columns:1fr; justify-items:start; }
   .footer-badge { width:160px; justify-self:center; }
 }
+
+/* Text meant to be copied, such as an account number: one click or tap
+   selects all of it, and it never wraps. */
+.copyable {
+  display: inline-block;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: copy;
+  -webkit-user-select: all;
+  user-select: all;
+}
