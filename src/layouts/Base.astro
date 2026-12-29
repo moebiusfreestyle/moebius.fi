@@ -35,9 +35,9 @@ const {
 } = Astro.props;
 
 // The SkiTour dropdown: the coming season (skitour.mdx, labelled with its
-// `section`) and then the past seasons (skitour-YYYY.mdx),
+// first "# SkiTour YYYY" heading) and then the past seasons (skitour-YYYY.mdx),
 // newest first. A new season page appears there automatically.
-const currentSeason = (await getEntry('pages', 'skitour'))?.data.section ?? 'SkiTour';
+const currentSeason = (await getEntry('pages', 'skitour'))?.body?.match(/^# (SkiTour \d{4})/m)?.[1] ?? 'SkiTour';
 const pastSeasons = (await getCollection('pages', (p) => /^skitour-\d{4}$/.test(p.id)))
   .map((p) => p.id)
   .sort()
