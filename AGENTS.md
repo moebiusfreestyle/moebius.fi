@@ -133,7 +133,8 @@ The front page (`index.mdx`) repeats the coming season's event list in its
 previews) names the dates and classes; when a new season is announced,
 update all of these.
 A past season is split into subpages: `skitour-YYYY.mdx` holds the poster
-and the season standings (`# YYYY Kokonaistulokset`), and each event is a
+and the season standings (`# YYYY Kokonaistulokset`); its event list links each
+date and venue to the event's page. Each event is a
 subpage `skitour-YYYY/<venue>-<d>-<m>.mdx` (e.g. `talma-17-1.mdx`) with
 `navLabel: "Talma 17.1."`, `contentLabel: "Tulokset"` and `date`. The
 event page holds `# Tulokset …` and the venue's `<Logos>` row; the original
