@@ -124,15 +124,18 @@ at render time as an inline `text-align` style.
 
 ### SkiTour result pages
 
-`skitour.mdx` is the coming season; `skitour-YYYY.mdx` holds a past season.
-The SkiTour menu lists the coming season, labelled from the first
-`# SkiTour YYYY` heading of `skitour.mdx`, then the past seasons, newest
+`skitour.mdx` opens the coming season with the invitation to its next event, so
+that `/skitour/` (the address on the poster and the entry form) shows it first;
+`skitour/kausi-YYYY.mdx` holds the season's poster, event list and classes.
+`skitour-YYYY.mdx` holds a past season.
+The SkiTour menu lists the coming season, labelled from the `section` of
+`skitour.mdx`, then the past seasons, newest
 first; both update automatically. The coming season's hero shows the SkiTour logo
 (`hero.logo`, a white version of `moebius91.png`); past season pages open
 with the poster instead.
 The front page (`index.mdx`) repeats the coming season's event list in its
-"Moe SkiTour" column, and the `description` of `skitour.mdx` (shown in link
-previews) names the dates and classes; when a new season is announced,
+"Moe SkiTour" column, and the `description` of `skitour/kausi-YYYY.mdx` (shown in
+link previews) names the dates and classes; when a new season is announced,
 update all of these.
 A past season is split into subpages: `skitour-YYYY.mdx` holds the poster
 and the season standings (`# YYYY Kokonaistulokset`); its event list links each
